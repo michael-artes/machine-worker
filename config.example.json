@@ -1,0 +1,26 @@
+{
+  "machine_id": "machine-a",
+  "agent": "copilot",
+  "cli_path": "/usr/local/bin/copilot",
+  "broker_api": "https://<host>.cloudamqp.com/api",
+  "vhost": "<vhost>",
+  "broker_user": "worker-machine-a",
+  "poll_seconds": 3,
+  "task_poll_seconds": 2,
+  "heartbeat_seconds": 30,
+  "max_timeout_seconds": 3600,
+  "allow_remote_update": true,
+  "projects_root": "~/workspace",
+  "new_project_modes": ["READ_ONLY", "EDIT"],
+  "projects": {
+    "backend-api": {
+      "path": "/home/dev/projects/backend-api",
+      "allowed_modes": ["READ_ONLY", "EDIT"]
+    }
+  },
+  "profiles": {
+    "READ_ONLY": [],
+    "EDIT": [],
+    "EDIT_AND_TEST": []
+  }
+}

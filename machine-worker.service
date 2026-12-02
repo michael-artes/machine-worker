@@ -1,0 +1,11 @@
+[Unit]
+Description=machine-worker (AI Agents Controller)
+After=network-online.target
+
+[Service]
+ExecStart=%h/machine-worker/run.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
