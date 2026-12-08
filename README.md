@@ -1,4 +1,4 @@
-# machine-worker
+# machine-worker edit
 
 Executor local do **AI Agents Controller** (ver `arquitetura-4.md`). Roda nas máquinas com IA
 (A = Copilot, B = Claude Code, D = Antigravity), recebe tarefas da Máquina C pelo CloudAMQP e
